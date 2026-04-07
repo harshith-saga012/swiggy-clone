@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Swiggy Clone",
+    "slug": "swiggy-clone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "swiggyclone",
+    "platforms": ["android"],
+    "android": {
+      "package": "com.swiggyclone.app"
+    },
+    "extra": {}
+  }
+}
